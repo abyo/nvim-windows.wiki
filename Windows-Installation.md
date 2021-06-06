@@ -19,6 +19,8 @@ Don't forget to reboot your computer after installing everything. Let's move on 
 
 Before installing specific plugin stuff, we need to open neoVim to install our package manager `packer`. Simply launch neoVim, launch a file in the config (init.lua for example) then type `:PackerSync`. At this point, neoVim should ask you if you want to install Packer, just press `y` then follow instructions.
 
+Before going to next step, use scoop to install fzf and ripgrep: `scoop install fzf ripgrep`
+
 ## Step 3: Lazygit & tree-sitter
 
 Now that our package manager is setup and that plugins are installed, we need to type a command to make the `lazygit` plugin work, simply open a powershell in admin then type: `scoop install lazygit`. Done!

@@ -47,7 +47,7 @@ which can be found in the default folder.**
 
 ²: Probably needs the plenary plugin to work
 
-## Kommentary ([back to top](#mappings))
+## Kommentary ([back to top](#toc))
 
 ```bash
 use 'b3nj5m1n/kommentary'
@@ -58,7 +58,7 @@ use 'b3nj5m1n/kommentary'
 | Normal | Leader-c |   Comment current line   |
 | Visual | Leader-c | Comment visual selection |
 
-## Git ([back to top](#mappings))
+## Git ([back to top](#toc))
 
 ```bash
 use 'lewis6991/gitsigns.nvim'
@@ -70,7 +70,7 @@ use 'sindrets/diffview.nvim'
 |:------:|:----------:|:--------------:|
 | Normal |  Leader-gs | ~Opens Lazygit |
 
-## Startify ([back to top](#mappings))
+## Startify ([back to top](#toc))
 
 ```bash
 use 'mhinz/vim-startify'
@@ -82,7 +82,7 @@ use 'mhinz/vim-startify'
 | Normal | Leader-sl |  Load Session  |
 | Normal | Leader-sd | Delete Session |
 
-## Indent Guides ([back to top](#mappings))
+## Indent Guides ([back to top](#toc))
 
 ```bash
 use 'glepnir/indent-guides.nvim'
@@ -95,7 +95,7 @@ use 'glepnir/indent-guides.nvim'
 | Normal | Leader-id | Disable Indent Guides |
 
 
-## Telescope ([back to top](#mappings))
+## Telescope ([back to top](#toc))
 
 ```bash
 use 'pwntester/octo.nvim'
@@ -110,7 +110,7 @@ use 'nvim-telescope/telescope-fzy-native.nvim'
 | Normal | Leader-bu |     Switch onto specific buffer     |
 | Normal |  Leader-f | Search for specific line in project |
 
-## FileTree ([back to top](#mappings))
+## FileTree ([back to top](#toc))
 
 ```bash
 use 'kyazdani42/nvim-tree.lua'
@@ -121,7 +121,7 @@ use 'kyazdani42/nvim-tree.lua'
 | Normal |   C-b   |  Show file Tree  |
 
 
-## Terminal ([back to top](#mappings))
+## Terminal ([back to top](#toc))
 
 ```bash
 use 'akinsho/nvim-toggleterm.lua'

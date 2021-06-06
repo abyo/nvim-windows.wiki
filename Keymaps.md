@@ -25,7 +25,7 @@ which can be found in the default folder.**
 - [FileTree](#filetree-back-to-top)
 - [Terminal](#terminal-back-to-top)
 
-## Default ([back to top](#mappings))
+## Default ([back to top](#toc))
 
 |      Mode     |        Mapping       |                   Description                  |
 |:-------------:|:--------------------:|:----------------------------------------------:|

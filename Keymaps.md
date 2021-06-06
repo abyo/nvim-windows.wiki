@@ -14,6 +14,8 @@ A quick reminder:
 **The leader key can be changed in the [settings.lua](/lua/lt/defaults/settings.lua) file
 which can be found in the default folder.**
 
+## ToC
+
 ---
 
 - [Default](#default-back-to-top)

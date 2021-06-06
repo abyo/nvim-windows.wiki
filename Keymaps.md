@@ -16,8 +16,6 @@ which can be found in the default folder.**
 
 ## ToC
 
----
-
 - [Default](#default-back-to-top)
 - [Kommentary](#kommentary-back-to-top)
 - [Git](#git-back-to-top)
@@ -26,8 +24,6 @@ which can be found in the default folder.**
 - [Fzf](#fzf-back-to-top)
 - [FileTree](#filetree-back-to-top)
 - [Terminal](#terminal-back-to-top)
-
----
 
 ## Default ([back to top](#mappings))
 

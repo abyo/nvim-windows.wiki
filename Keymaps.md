@@ -11,7 +11,7 @@ A quick reminder:
 - `M` is `ALT`
 - `Leader` is the space bar
 
-**The leader key can be changed in the [settings.lua](/lua/lt/defaults/settings.lua) file
+**The leader key can be changed in the [settings.lua](https://github.com/abyo/nvim-windows/blob/main/lua/settings/init.lua) file
 which can be found in the default folder.**
 
 ## ToC
@@ -24,6 +24,7 @@ which can be found in the default folder.**
 - [Fzf](#fzf-back-to-top)
 - [FileTree](#filetree-back-to-top)
 - [Terminal](#terminal-back-to-top)
+- [Glow](#glow-back-to-top)
 
 ## Default ([back to top](#toc))
 
@@ -131,3 +132,13 @@ use 'akinsho/nvim-toggleterm.lua'
 |:--------:|:--------:|:--------------------:|
 |  Normal  | Leader-t | Toggle/hide terminal |
 | Terminal | Leader-t | Toggle/hide terminal |
+
+## Glow ([back to top](#toc))
+
+```bash
+use 'npxbr/glow.nvim'
+```
+
+|   Mode   |  Mapping  |              Description              |
+|:--------:|:---------:|:-------------------------------------:|
+|  Normal  | Leader-mp | Show markdown preview of current file |

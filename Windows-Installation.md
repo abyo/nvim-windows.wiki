@@ -21,9 +21,9 @@ Before installing specific plugin stuff, we need to open neoVim to install our p
 
 Before going to next step, use scoop to install fzf and ripgrep: `scoop install fzf ripgrep`
 
-## Step 3: Lazygit & tree-sitter
+## Step 3: Lazygit, glow & tree-sitter
 
-Now that our package manager is setup and that plugins are installed, we need to type a command to make the `lazygit` plugin work, simply open a powershell in admin then type: `scoop install lazygit`. Done!
+Now that our package manager is setup and that plugins are installed, we need to type a command to make the `lazygit/glow` plugins work, simply open a powershell in admin then type: `scoop install lazygit glow`. Done!
 
 ### Tree-sitter
 

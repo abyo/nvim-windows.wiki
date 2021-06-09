@@ -25,6 +25,7 @@ which can be found in the default folder.**
 - [FileTree](#filetree-back-to-top)
 - [Terminal](#terminal-back-to-top)
 - [Glow](#glow-back-to-top)
+- [Motion](#motion-back-to-top)
 
 ## Default ([back to top](#toc))
 
@@ -142,3 +143,19 @@ use 'npxbr/glow.nvim'
 |   Mode   |  Mapping  |              Description              |
 |:--------:|:---------:|:-------------------------------------:|
 |  Normal  | Leader-mp | Show markdown preview of current file |
+
+## Motion ([back to top](#toc))
+
+```bash
+use 'mg979/vim-visual-multi'
+use 'haya14busa/vim-asterisk'
+use 'kevinhwang91/nvim-hlslens'
+```
+
+|  Mode  | Mapping |               Description              |
+|:------:|:-------:|:--------------------------------------:|
+| Normal |   /**   |   Search specific word (** = word(s))  |
+| Normal |   n/N   |  Jump to next instance (last pattern)  |
+| Normal |    *    |       Search word next to cursor       |
+| Normal |   C-n   |          Select word to modify         |
+|   V-M  |    n    | Add multiple cursor (c to modify word) |

@@ -8,7 +8,6 @@ First, let's start by installing stuff to make this config works.
 
 - LUA is installed with [WinLua](http://winlua.net/), necessary for the config in general
 - Git is installed with [Git](https://git-scm.com/downloads), necessary for tree-sitter and git plugins
-- GitCLI is installed with [GitCLI](https://cli.github.com/), necessary for the `Octo` plugin
 - Choco is installed with [Choco](https://chocolatey.org/install), necessary to install the compiler (llvm)
 - Scoop is installed with [Scoop](https://scoop.sh/), necessary to install lazygit
 - Hack Nerd font is installed with [Hack](https://github.com/ryanoasis/nerd-fonts/releases/download/v2.1.0/Hack.zip), necessary for some plugins icons

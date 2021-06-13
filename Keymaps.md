@@ -41,7 +41,7 @@ which can be found in the default folder.**
 |     Visual    |          C-c         |                      Copy                      |
 | Normal/Insert |          C-v         |                      Paste                     |
 |     Visual    |          J/K         |          Move a selected line up/down          |
-|     Visual    |       tab/s-tab      |                    Indenting                   |
+|     Visual    |          </>         |                    Indenting                   |
 |     Normal    |      Leader-bac      |      Close all buffers except current one      |
 |     Normal    |       Leader-bc      |              Close current buffer              |
 |     Visual    |           d          |          Delete a line in visual mode          |

@@ -6,9 +6,9 @@
   - [x] ToDos
   - [ ] Snippets
 - [ ] Add new screenshots for README
-- [x] Move compe (autocompletion) to generic config
+- [ ] Language support table
 - [ ] Add whichkey plugin
-- [ ] Move single setup lines to plugin file
+- [ ] Move single setup lines to plugin.lua file
 - [ ] Add keymaps to autocomplete for better navigation
 - [ ] Complete README
 

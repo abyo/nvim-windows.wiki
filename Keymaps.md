@@ -131,8 +131,8 @@ use 'akinsho/nvim-toggleterm.lua'
 
 |   Mode   |  Mapping |      Description     |
 |:--------:|:--------:|:--------------------:|
-|  Normal  | Leader-t | Toggle/hide terminal |
-| Terminal | Leader-t | Toggle/hide terminal |
+|  Normal  | Leader-tt | Toggle/hide terminal |
+| Terminal | Leader-tt | Toggle/hide terminal |
 
 ## Glow ([back to top](#toc))
 

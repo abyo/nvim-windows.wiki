@@ -5,12 +5,12 @@
   - [x] Keymaps
   - [x] ToDos
   - [ ] Snippets
-- [ ] Add new screenshots for README
+- [x] Add new screenshots for README
+- [ ] Make an installation script
 - [ ] Language support table
 - [ ] Add whichkey plugin
 - [ ] Move single setup lines to plugin.lua file
 - [ ] Add keymaps to autocomplete for better navigation
-- [ ] Complete README
 
 ### Lua
 

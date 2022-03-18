@@ -28,7 +28,9 @@ Now that our package manager is setup and that plugins are installed, we need to
 
 This plugin is mandatory and offers better syntax highlighting (and way more...), the issue is that it's pretty confusing to install on Windows.
 
-First, we need to install the compiler (llvm), simply open a powershell in admin then type: `choco install llvm`. Next, you need to download the pre-compiled parsers by using [this link](https://github.com/nvim-treesitter/nvim-treesitter/suites/2333878319/artifacts/49201263) or [this one](https://cdn.discordapp.com/attachments/833397619233521724/851120448745766942/tree-sitter-windows-x64.gz). Unzip the compressed file in `C:\Users\<USER>\AppData\Local\nvim-data\site\pack\packer\start\nvim-treesitter\parser`. Done!
+First, we need to install the compiler (zig and llvm), simply open a powershell in admin then type: `choco install llvm` and finally `scoop install zig`. Done!
+
+PS: if you have any errors during the installation of the parsers, just close your window then restart neovim.
 
 ## Step 4: Profit!
 

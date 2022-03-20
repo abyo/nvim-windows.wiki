@@ -32,6 +32,10 @@ First, we need to install the compiler (zig and llvm), simply open a powershell 
 
 PS: if you have any errors during the installation of the parsers, just close your window then restart neovim.
 
-## Step 4: Profit!
+## Step 4: NullLS
+
+NullLsInfo and install the formatting/diagnostics binaries then add it inside the null-ls file. (reformat this)
+
+## Step 5: Profit!
 
 At this point the generic installation is done.

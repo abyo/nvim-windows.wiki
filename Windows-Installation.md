@@ -16,26 +16,20 @@ Don't forget to reboot your computer after installing everything. Let's move on 
 
 ## Step 2: Open neoVim
 
-Before installing specific plugin stuff, we need to open neoVim to install our package manager `packer`. Simply launch neoVim, launch a file in the config (init.lua for example) then type `:PackerSync`. At this point, neoVim should ask you if you want to install Packer, just press `y` then follow instructions.
+Before installing specific plugin stuff, we need to open neoVim to install our package manager `packer`. Simply launch neoVim, launch a file in the config (init.lua for example). At this point, neoVim should install packer by itself, when it's done, just relaunch neoVim.
 
 Before going to next step, use scoop to install fzf and ripgrep: `scoop install fzf ripgrep`
 
-## Step 3: Lazygit, glow & tree-sitter
+## Step 3: Lazygit & tree-sitter
 
-Now that our package manager is setup and that plugins are installed, we need to type a command to make the `lazygit/glow` plugins work, simply open a powershell in admin then type: `scoop install lazygit glow`. Done!
+Now that our package manager is setup and that plugins are installed, we need to type a command to make the `lazygit` plugins work, simply open a powershell in admin then type: `scoop install lazygit`. Done!
 
 ### Tree-sitter
 
-This plugin is mandatory and offers better syntax highlighting (and way more...), the issue is that it's pretty confusing to install on Windows.
-
-First, we need to install the compiler (zig and llvm), simply open a powershell in admin then type: `choco install llvm` and finally `scoop install zig`. Done!
+This plugin is mandatory and offers better syntax highlighting (and way more...), the issue is that it's pretty confusing to install on Windows. First, we need to install the compiler (zig and llvm), simply open a powershell in admin then type: `choco install llvm` and finally `scoop install zig`. Done!
 
 PS: if you have any errors during the installation of the parsers, just close your window then restart neovim.
 
-## Step 4: NullLS
+## Step 4: Install plugins
 
-NullLsInfo and install the formatting/diagnostics binaries then add it inside the null-ls file. (reformat this)
-
-## Step 5: Profit!
-
-At this point the generic installation is done.
+All that's left to do is install plugins. Go in the `lua/plugins.lua` file and save by using `:w` or just use the shortcut `C-s`.

@@ -22,7 +22,7 @@ Before going to next step, use scoop to install fzf and ripgrep: `scoop install 
 
 ## Step 3: Lazygit & tree-sitter
 
-Now that our package manager is setup and that plugins are installed, we need to type a command to make the `lazygit` plugins work, simply open a powershell in admin then type: `scoop install lazygit`. Done!
+Now that our package manager is setup and that plugins are installed, we need to type a command to make the `lazygit` plugins work, simply open a powershell in admin then type: `scoop bucket add extras` to add extras then `scoop install lazygit` to install lazygit. Done!
 
 ### Tree-sitter
 

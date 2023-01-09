@@ -8,7 +8,6 @@ First, let's start by installing stuff to make this config works.
 
 - LUA is installed with [WinLua](http://winlua.net/), necessary for the config in general
 - Git is installed with [Git](https://git-scm.com/downloads), necessary for tree-sitter and git plugins
-- Choco is installed with [Choco](https://chocolatey.org/install), necessary to install the compiler (llvm)
 - Scoop is installed with [Scoop](https://scoop.sh/), necessary to install lazygit
 - Hack Nerd font is installed with [Hack](https://github.com/ryanoasis/nerd-fonts/releases/download/v2.1.0/Hack.zip), necessary for some plugins icons
 
@@ -26,7 +25,7 @@ Now that our package manager is setup and that plugins are installed, we need to
 
 ### Tree-sitter
 
-This plugin is mandatory and offers better syntax highlighting (and way more...), the issue is that it's pretty confusing to install on Windows. First, we need to install the compiler (zig and llvm), simply open a powershell in admin then type: `choco install llvm` and finally `scoop install zig`. Done!
+This plugin is mandatory and offers better syntax highlighting (and way more...), the issue is that it's pretty confusing to install on Windows. First, we need to install the compiler (zig and llvm), simply open a powershell in admin then type: `scoop install zig llvm`. Done!
 
 PS: if you have any errors during the installation of the parsers, just close your window then restart neovim.
 
